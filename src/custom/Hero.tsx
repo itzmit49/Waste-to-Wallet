@@ -123,7 +123,7 @@ export default function Hero() {
 
 
        {/* How It Works Section */}
-      <section className="py-16 sm:py-24">
+      <section className="py-16 sm:py-24 bg-emerald-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">How It Works</h2>
@@ -169,7 +169,7 @@ export default function Hero() {
       </section>
 
 
-       <section className="py-16 sm:py-24 bg-muted/30">
+       <section className="py-16 sm:py-24  bg-emerald-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">Why Join Waste-to-Wallet?</h2>
